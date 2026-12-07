@@ -1,0 +1,11 @@
+CredChain Demonstration Credential
+
+Certificate Number: DJ-CSE-2026-001
+Recipient: Test Student
+Programme: B.Tech - Computer Science and Engineering
+Specialisation: Internet of Things, Cyber Security and Blockchain Technology
+Credential: Introduction to Blockchain Technology Laboratory - Project Completion
+Issued for: CredChain blockchain credential verification demonstration
+
+This is a deliberately non-sensitive demonstration document. Its SHA-256 hash is
+stored on Ethereum Sepolia; the document itself is not uploaded to the blockchain.
